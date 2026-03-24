@@ -4,7 +4,7 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Тітовченко Нікіта Юрійович, 23");
+            Console.WriteLine("Тітовченко Нікіта Юрійович новий код GitHub, 23");
         }
     }
 }
